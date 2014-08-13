@@ -1,5 +1,5 @@
 ### Contributing
-All contributions are welcomed and greatly appreciated as the primary contributors work on this outside of day-to-day jobs. Please look over the [contribution guidelines]
+All contributions are welcomed and greatly appreciated as the primary contributors work on this outside of day-to-day jobs. Please look over the [contribution guidelines](https://github.com/martypitt/swagger-springmvc/wiki/Contribution-guidelines)
 
 ### Development Environment
 - idea intellij 13+
