@@ -1,4 +1,6 @@
-## Some general guidelines 
+# Some general guidelines 
+
+## Before you submit an issue please read [issue submitting guidelines](https://github.com/martypitt/swagger-springmvc/wiki/Issue-Submission)
 
 ### Here are some great resources 
 [Github Flow](https://guides.github.com/introduction/flow/index.html)
